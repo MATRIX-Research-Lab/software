@@ -228,7 +228,7 @@
     "href": "tools/metvae.html#citation",
     "title": "MetVAE",
     "section": "Citation",
-    "text": "Citation\nLin H, Zhang L, Lotfi A, Jarmusch A, Lee I, Kim A, Morton JT, Aksenov A. Protocol for constructing correlation-based molecular networks from large-scale untargeted metabolomics data. bioRxiv (2026). doi:10.1101/2025.04.26.649581"
+    "text": "Citation\nLin H, Zhang L, Lotfi A, Jarmusch A, Lee I, Kim A, Morton JT, Aksenov A. Protocol for constructing correlation-based molecular networks from large-scale untargeted metabolomics data. STAR Protocols 7(4):104956 (2026). doi:10.1016/j.xpro.2026.104956"
   },
   {
     "objectID": "tools/metvae.html#related-methods",
