@@ -3,6 +3,7 @@ a { text-decoration-color: var(--accent); text-underline-offset: 3px; }
 a:hover { color: var(--accent); }
 .navbar { border-bottom: 1px solid var(--line); }
 .navbar-brand { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+.navbar .navbar-logo { width: 28px; height: 28px; max-height: none; padding: 0; margin-right: 4px; border-radius: 6px; }
 .nav-footer { border-top: 1px solid var(--line); font-size: .85rem; }
 main.content h1.title { font-size: 2.3rem; }
 .lead-line { color: var(--ink-2); font-size: 1.1rem; max-width: 46rem; }

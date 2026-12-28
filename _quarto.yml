@@ -12,6 +12,8 @@ website:
   description: "Open-source statistical software for microbiome, metabolomics, and multi-omics data from the MATRIX Research Lab."
   site-url: https://matrix-research-lab.github.io/software/
   navbar:
+    logo: assets/icon.png
+    logo-alt: "MATRIX Lab"
     left:
       - href: tools/index.qmd
         text: Tools
