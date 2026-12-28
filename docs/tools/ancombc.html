@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Differential abundance analysis of microbiome count data with correction for sample-specific sampling fraction bias.">
+<meta name="description" content="Tests which microbial taxa differ in abundance between groups, corrected for the bias caused by unequal sampling fractions.">
 
-<title>ANCOM-BC – Open-Source Software</title>
+<title>ANCOM-BC – MATRIX Lab Open-Source Software</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -80,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ba76710c152a9e70589c0ebadcc5f94a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ab84bda778f937aa71a066ec42fbc3ce.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e685adfa9bcbe4206b0089c43b4eb21f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a27e80e9a405e339303eea5af1d406ef.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -142,10 +142,11 @@ window.Quarto = {
 };
 </script>
 
+<link rel="stylesheet" href="../assets/fonts.css">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -153,18 +154,18 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../assets/icon.png" alt="MATRIX Lab" class="navbar-logo light-content">
-    <img src="../assets/icon.png" alt="MATRIX Lab" class="navbar-logo dark-content">
+    <img src="../assets/icon.svg" alt="Home" class="navbar-logo light-content">
+    <img src="../assets/icon.svg" alt="Home" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Open-Source Software</span>
+    <span class="navbar-title">MATRIX Lab Open-Source Software</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../tools/index.html"> 
 <span class="menu-text">Tools</span></a>
@@ -175,13 +176,11 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../community.html"> 
-<span class="menu-text">Community</span></a>
+<span class="menu-text">Help</span></a>
   </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://matrix-research-lab.github.io/"> 
-<span class="menu-text">MATRIX Lab</span></a>
+<span class="menu-text">Lab website</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -190,17 +189,97 @@ window.Quarto = {
             <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <a class="flex-grow-1 no-decor" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+          <h1 class="quarto-secondary-nav-title">ANCOM-BC</h1>
+        </a>     
+    </div>
+  </nav>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Group differences</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../tools/ancombc.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">ANCOM-BC</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../tools/ancombc2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">ANCOM-BC2</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Correlated microbial taxa</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../tools/secom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">SECOM</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Correlated metabolites</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../tools/metvae.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">MetVAE</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Multiple omics layers</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../tools/triger.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">TriGer</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#platforms" id="toc-platforms" class="nav-link active" data-scroll-target="#platforms">Platforms</a></li>
+  <li><a href="#how-it-works" id="toc-how-it-works" class="nav-link active" data-scroll-target="#how-it-works">How it works</a></li>
+  <li><a href="#platforms" id="toc-platforms" class="nav-link" data-scroll-target="#platforms">Platforms</a></li>
   <li><a href="#extended-tutorial" id="toc-extended-tutorial" class="nav-link" data-scroll-target="#extended-tutorial">Extended tutorial</a></li>
   <li><a href="#citation" id="toc-citation" class="nav-link" data-scroll-target="#citation">Citation</a></li>
   <li><a href="#related-methods" id="toc-related-methods" class="nav-link" data-scroll-target="#related-methods">Related methods</a></li>
@@ -212,12 +291,12 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">ANCOM-BC</h1>
+<h1 class="title d-none d-lg-block">ANCOM-BC</h1>
 </div>
 
 <div>
   <div class="description">
-    Differential abundance analysis of microbiome count data with correction for sample-specific sampling fraction bias.
+    Tests which microbial taxa differ in abundance between groups, corrected for the bias caused by unequal sampling fractions.
   </div>
 </div>
 
@@ -234,10 +313,33 @@ window.Quarto = {
 </header>
 
 
-<div class="method-meta">
-<p><span class="area">Microbiome differential abundance</span> <span class="status released">released</span> <span class="badge-p">R</span> <span class="badge-p">Python</span> <span class="badge-p">QIIME 2</span></p>
+<div class="install"><div role="tablist" aria-label="Install in" hidden=""><button role="tab" type="button" id="install-1-tab" aria-controls="install-1">R</button><button role="tab" type="button" id="install-2-tab" aria-controls="install-2">Python</button><button role="tab" type="button" id="install-3-tab" aria-controls="install-3">QIIME 2</button></div><div class="panels"><div role="tabpanel" id="install-1" aria-labelledby="install-1-tab"><pre><code>BiocManager::install("ANCOMBC")</code></pre></div><div role="tabpanel" id="install-2" aria-labelledby="install-2-tab"><pre><code>pip install scikit-bio</code></pre></div><div role="tabpanel" id="install-3" aria-labelledby="install-3-tab"><p>Included in the <a href="https://amplicon-docs.qiime2.org/en/stable/references/plugins/composition.html#q2-action-composition-ancombc">QIIME
+2 amplicon distribution</a> as <code>qiime composition ancombc</code>.</p></div></div><button type="button" class="copy" hidden="">Copy</button></div>
+<figure class="result figure"><picture><source media="(max-width: 767px)" srcset="../assets/figures/ancombc-phone.svg"><img src="../assets/figures/ancombc.svg" alt="Log fold changes of 21 microbial taxa, obese versus lean, with 95% confidence intervals. Clostridium cluster IX is higher in the obese group, with an adjusted p-value below 0.05." width="820" height="537" class="figure-img"></picture><figcaption>Log fold changes (natural log) in absolute abundance of 21 microbial
+taxa in Western adults, obese versus lean, with 95% confidence
+intervals, adjusted for age and region. The filled point has an adjusted
+<em>p</em>-value below 0.05.</figcaption></figure>
+<div class="choice">
+<section id="use-it-when" class="level2">
+<h2 class="anchored" data-anchor-id="use-it-when">Use it when</h2>
+<ul>
+<li>the data are microbial counts from two or more groups;</li>
+<li>an effect estimate with its standard error is needed for each microbial taxon;</li>
+<li>each subject contributes one sample.</li>
+</ul>
+</section>
+<section id="use-another-method-when" class="level2 unlisted">
+<h2 class="unlisted anchored" data-anchor-id="use-another-method-when">Use another method when</h2>
+<ul>
+<li>subjects are measured repeatedly, or the question is a pairwise comparison or a trend: <a href="../tools/ancombc2.html">ANCOM-BC2</a>;</li>
+<li>the question is which microbial taxa are correlated: <a href="../tools/secom.html">SECOM</a>.</li>
+</ul>
+</section>
 </div>
+<section id="how-it-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
 <p>ANCOM-BC (analysis of compositions of microbiomes with bias correction) tests for differential abundance of taxa between groups. It estimates the sample-specific sampling fraction, corrects the resulting bias in a log-linear model, and reports effect estimates, standard errors, and adjusted <em>p</em>-values for each taxon.</p>
+</section>
 <section id="platforms" class="level2">
 <h2 class="anchored" data-anchor-id="platforms">Platforms</h2>
 <table class="caption-top table">
@@ -681,10 +783,10 @@ H_0: \beta_{ik} = 0 \quad \text{with} \quad W_{ik} = \hat{\beta}_{ik} / \widehat
 <span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Log fold change (obese versus lean)"</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
 <span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="fig-lfc" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-lfc" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Log fold change (natural log) in absolute abundance, obese versus lean, with 95% confidence intervals. Filled points have an adjusted p-value below 0.05.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-lfc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="ancombc_files/figure-html/fig-lfc-1.png" class="img-fluid figure-img" width="672">
+<img src="ancombc_files/figure-html/fig-lfc-1.png" class="img-fluid figure-img" alt="Log fold change (natural log) in absolute abundance, obese versus lean, with 95% confidence intervals. Filled points have an adjusted p-value below 0.05." width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-lfc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: Log fold change (natural log) in absolute abundance, obese versus lean, with 95% confidence intervals. Filled points have an adjusted p-value below 0.05.
@@ -1063,7 +1165,6 @@ Figure&nbsp;1: Log fold change (natural log) in absolute abundance, obese versus
 <h2 class="anchored" data-anchor-id="related-methods">Related methods</h2>
 <ul>
 <li><a href="../tools/ancombc2.html">ANCOM-BC2</a>: multiple groups, covariate adjustment, and repeated measures.</li>
-<li><a href="../tools/ancombc3.html">ANCOM-BC3</a>: in development.</li>
 <li><a href="../tools/secom.html">SECOM</a>: correlation between taxa, distributed in the same R package.</li>
 </ul>
 
@@ -1559,8 +1660,8 @@ Figure&nbsp;1: Log fold change (natural log) in absolute abundance, obese versus
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item">
-    <a class="nav-link" href="https://matrix-research-lab.github.io/">
-<p>Lab website</p>
+    <a class="nav-link" href="https://github.com/MATRIX-Research-Lab">
+<p>GitHub</p>
 </a>
   </li>  
 </ul>
@@ -1571,4 +1672,5 @@ Figure&nbsp;1: Log fold change (natural log) in absolute abundance, obese versus
 
 
 
+<script src="../site_libs/quarto-contrib/software-site-1.0.0/site.js"></script>
 </body></html>

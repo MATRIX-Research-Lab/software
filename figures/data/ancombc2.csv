@@ -1,0 +1,22 @@
+taxon,overweight,obese,q,significant
+Bacteroidetes,0.000,0.466,0.00,TRUE
+Clostridium cluster IX,0.098,0.333,0.00,TRUE
+Clostridium cluster XI,-0.164,-0.309,0.00,TRUE
+Uncultured Clostridiales,-0.427,-0.427,0.00,TRUE
+Verrucomicrobia,-0.120,-0.278,0.17,FALSE
+Actinobacteria,0.000,-0.261,0.96,FALSE
+Bacilli,0.000,-0.141,1.00,FALSE
+Clostridium cluster I,-0.122,-0.143,1.00,FALSE
+Clostridium cluster III,-0.103,-0.103,1.00,FALSE
+Clostridium cluster IV,-0.117,-0.117,1.00,FALSE
+Clostridium cluster XIII,-0.011,-0.011,1.00,FALSE
+Clostridium cluster XIVa,-0.009,-0.066,1.00,FALSE
+Clostridium cluster XV,-0.049,-0.062,1.00,FALSE
+Clostridium cluster XVI,-0.058,-0.104,1.00,FALSE
+Clostridium cluster XVII,0.164,0.253,1.00,FALSE
+Clostridium cluster XVIII,0.000,-0.021,1.00,FALSE
+Cyanobacteria,-0.061,-0.083,1.00,FALSE
+Fusobacteria,0.000,0.018,1.00,FALSE
+Proteobacteria,0.096,0.133,1.00,FALSE
+Spirochaetes,0.097,0.196,1.00,FALSE
+Uncultured Mollicutes,-0.129,-0.129,1.00,FALSE

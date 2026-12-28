@@ -2,50 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://matrix-research-lab.github.io/software/tutorials/index.html</loc>
-    <lastmod>2026-11-23T22:42:55.959Z</lastmod>
-  </url>
-  <url>
-    <loc>https://matrix-research-lab.github.io/software/tools/amma.html</loc>
-    <lastmod>2026-11-16T02:48:05.250Z</lastmod>
-  </url>
-  <url>
-    <loc>https://matrix-research-lab.github.io/software/tools/ancombc3.html</loc>
-    <lastmod>2026-11-16T02:48:05.238Z</lastmod>
-  </url>
-  <url>
-    <loc>https://matrix-research-lab.github.io/software/tools/index.html</loc>
-    <lastmod>2026-11-16T02:48:05.266Z</lastmod>
+    <lastmod>2026-12-28T21:24:53.779Z</lastmod>
   </url>
   <url>
     <loc>https://matrix-research-lab.github.io/software/tools/secom.html</loc>
-    <lastmod>2026-11-24T21:11:14.770Z</lastmod>
+    <lastmod>2026-12-28T21:26:06.680Z</lastmod>
   </url>
   <url>
-    <loc>https://matrix-research-lab.github.io/software/tools/triger.html</loc>
-    <lastmod>2026-11-23T23:13:27.225Z</lastmod>
-  </url>
-  <url>
-    <loc>https://matrix-research-lab.github.io/software/community.html</loc>
-    <lastmod>2026-11-24T21:11:14.771Z</lastmod>
+    <loc>https://matrix-research-lab.github.io/software/tools/index.html</loc>
+    <lastmod>2026-12-28T21:27:18.907Z</lastmod>
   </url>
   <url>
     <loc>https://matrix-research-lab.github.io/software/tools/ancombc.html</loc>
-    <lastmod>2026-11-24T21:11:14.768Z</lastmod>
+    <lastmod>2026-12-28T21:26:06.678Z</lastmod>
   </url>
   <url>
-    <loc>https://matrix-research-lab.github.io/software/tools/diagmi.html</loc>
-    <lastmod>2026-11-23T22:14:28.473Z</lastmod>
-  </url>
-  <url>
-    <loc>https://matrix-research-lab.github.io/software/tools/metvae.html</loc>
-    <lastmod>2026-12-17T01:37:56.641Z</lastmod>
-  </url>
-  <url>
-    <loc>https://matrix-research-lab.github.io/software/tools/ancombc2.html</loc>
-    <lastmod>2026-11-24T21:11:14.769Z</lastmod>
+    <loc>https://matrix-research-lab.github.io/software/community.html</loc>
+    <lastmod>2026-12-28T21:24:53.779Z</lastmod>
   </url>
   <url>
     <loc>https://matrix-research-lab.github.io/software/index.html</loc>
-    <lastmod>2026-11-16T03:28:47.235Z</lastmod>
+    <lastmod>2026-12-28T21:24:53.750Z</lastmod>
+  </url>
+  <url>
+    <loc>https://matrix-research-lab.github.io/software/tools/ancombc2.html</loc>
+    <lastmod>2026-12-28T21:26:06.679Z</lastmod>
+  </url>
+  <url>
+    <loc>https://matrix-research-lab.github.io/software/tools/metvae.html</loc>
+    <lastmod>2026-12-28T21:26:06.680Z</lastmod>
+  </url>
+  <url>
+    <loc>https://matrix-research-lab.github.io/software/tools/triger.html</loc>
+    <lastmod>2026-12-28T21:26:06.681Z</lastmod>
   </url>
 </urlset>

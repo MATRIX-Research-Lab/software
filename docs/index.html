@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Open-Source Software</title>
+<title>MATRIX Lab Open-Source Software</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -46,10 +46,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ba76710c152a9e70589c0ebadcc5f94a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ab84bda778f937aa71a066ec42fbc3ce.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e685adfa9bcbe4206b0089c43b4eb21f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a27e80e9a405e339303eea5af1d406ef.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,9 +87,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-format','listing-execute','listing-engines','listing-language','listing-title','listing-description','listing-area','listing-order','listing-status','listing-platforms','listing-related','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-tutorial','listing-toc','listing-toc-depth','listing-toc-title','listing-knitr',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-filters','listing-format','listing-execute','listing-engines','listing-language','listing-title','listing-description','listing-question','listing-order','listing-platforms','listing-home-figure','listing-install','listing-figure','listing-use-when','listing-use-other','listing-toc','listing-toc-depth','listing-toc-title','listing-knitr','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-title","listing-description","listing-area","listing-order","listing-status","listing-platforms","listing-related","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-tutorial","listing-toc","listing-toc-depth","listing-toc-title","listing-knitr"],
+      searchColumns: ["listing-project","listing-website","listing-filters","listing-format","listing-execute","listing-engines","listing-language","listing-title","listing-description","listing-question","listing-order","listing-platforms","listing-home-figure","listing-install","listing-figure","listing-use-when","listing-use-other","listing-toc","listing-toc-depth","listing-toc-title","listing-knitr","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -131,6 +131,7 @@ window.Quarto = {
 };
 </script>
 
+<link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 
@@ -142,18 +143,18 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./assets/icon.png" alt="MATRIX Lab" class="navbar-logo light-content">
-    <img src="./assets/icon.png" alt="MATRIX Lab" class="navbar-logo dark-content">
+    <img src="./assets/icon.svg" alt="Home" class="navbar-logo light-content">
+    <img src="./assets/icon.svg" alt="Home" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Open-Source Software</span>
+    <span class="navbar-title">MATRIX Lab Open-Source Software</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./tools/index.html"> 
 <span class="menu-text">Tools</span></a>
@@ -164,13 +165,11 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./community.html"> 
-<span class="menu-text">Community</span></a>
+<span class="menu-text">Help</span></a>
   </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://matrix-research-lab.github.io/"> 
-<span class="menu-text">MATRIX Lab</span></a>
+<span class="menu-text">Lab website</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -191,286 +190,55 @@ window.Quarto = {
 
 <div id="listing-front" class="quarto-listing quarto-listing-container-custom">
 
-<svg class="ink-defs" width="0" height="0" aria-hidden="true" focusable="false">
-  <defs>
-    <filter id="ink-edge" x="-20%" y="-20%" width="140%" height="140%">
-      <feturbulence type="fractalNoise" basefrequency="0.035" numoctaves="3" seed="7" result="noise"></feturbulence>
-      <fedisplacementmap in="SourceGraphic" in2="noise" scale="7" xchannelselector="R" ychannelselector="G"></fedisplacementmap>
-    </filter>
-    <filter id="ink-wash" x="-40%" y="-40%" width="180%" height="180%">
-      <feturbulence type="fractalNoise" basefrequency="0.025" numoctaves="3" seed="4" result="noise"></feturbulence>
-      <fedisplacementmap in="SourceGraphic" in2="noise" scale="22" xchannelselector="R" ychannelselector="G"></fedisplacementmap>
-      <fegaussianblur stddeviation="2.2"></fegaussianblur>
-    </filter>
-    <!-- Ink spreading into wet paper, used when a fish is selected. -->
-    <filter id="ink-bleed" x="-50%" y="-50%" width="200%" height="200%">
-      <feturbulence type="fractalNoise" basefrequency="0.016" numoctaves="4" seed="11" result="noise"></feturbulence>
-      <fedisplacementmap in="SourceGraphic" in2="noise" scale="60" xchannelselector="R" ychannelselector="G" result="d"></fedisplacementmap>
-      <fegaussianblur in="d" stddeviation="5"></fegaussianblur>
-    </filter>
-    <filter id="ink-wobble">
-      <feturbulence type="fractalNoise" basefrequency="0.06" numoctaves="2" seed="2" result="noise"></feturbulence>
-      <fedisplacementmap in="SourceGraphic" in2="noise" scale="2.2" xchannelselector="R" ychannelselector="G"></fedisplacementmap>
-    </filter>
-  </defs>
-</svg>
-<div class="front">
-  <!-- The landscape is drawn into this element by assets/front.js. -->
-  <svg class="scene" viewbox="0 0 1600 900" preserveaspectratio="xMidYMid slice" aria-hidden="true" focusable="false"></svg>
-  <div class="front-in">
-    <header class="front-head">
-      <div class="eyebrow">MATRIX RESEARCH LAB · SOFTWARE</div>
-      <h1>Open-Source <em>Software</em> <span class="seal" lang="zh-Hant" aria-hidden="true">開源</span></h1>
-      <p>Statistical methods for microbiome, metabolomics, and multi-omics data.</p>
-      <p class="howto">Each stone is a type of analysis. Hover over a stone to call its methods, then select a fish to open its tutorial.</p>
-    </header>
-
-    <ul class="stage" aria-label="Software methods by type of analysis">
-      
-      <li class="cat" data-area="Microbiome differential abundance" style="--c:#a63d2f">
-        <button class="stone" type="button" aria-expanded="false">
-          <span class="stone-art" aria-hidden="true">
-            <svg viewbox="0 0 240 130" focusable="false">
-              <path class="stone-shadow" d="M14 86Q28 38 88 28Q152 8 210 48Q244 84 196 106Q96 134 14 86Z"></path>
-              <path class="stone-body" d="M22 76Q30 32 88 22Q150 6 204 42Q232 74 194 96Q104 122 22 76Z"></path>
-              <path class="stone-light" d="M48 62Q66 30 112 28Q152 20 180 40Q128 36 86 62Q64 76 48 62Z"></path>
-              <path class="stone-vein" d="M58 88q34-24 66-16t48-10M92 38q22 6 38-2M170 58q14 12 10 26"></path>
-              <path class="stone-water" d="M4 96q22 12 50 9M184 116q30-2 50-14M70 124h54"></path>
-            </svg>
-          </span>
-          <span class="stone-name">Microbiome differential abundance</span>
-        </button>
-        <ul class="school">
-          
-          <li class="sat" data-id="ancombc" data-platforms="R|Python|QIIME 2" data-planned="" data-desc="Differential abundance analysis of microbiome count data with correction for sample-specific sampling fraction bias." data-status="released">
-            <a class="fish" href="./tools/ancombc.html#extended-tutorial">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">ANCOM-BC</span>
-              
-            </a>
-          </li>
-          
-          <li class="sat" data-id="ancombc2" data-platforms="R|Python|QIIME 2" data-planned="" data-desc="Differential abundance analysis for multiple groups, with covariate adjustment and repeated measures." data-status="released">
-            <a class="fish" href="./tools/ancombc2.html#extended-tutorial">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">ANCOM-BC2</span>
-              
-            </a>
-          </li>
-          
-          <li class="sat dev" data-id="ancombc3" data-platforms="R|Python|Web tool" data-planned="R|Python|Web tool" data-desc="The next method in the ANCOM-BC family for microbiome differential abundance analysis." data-status="in development">
-            <a class="fish" href="./tools/ancombc3.html">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">ANCOM-BC3</span>
-              <span class="dev-label">in development</span>
-            </a>
-          </li>
-          
-        </ul>
-      </li>
-      
-      <li class="cat" data-area="Microbiome correlation" style="--c:#476e61">
-        <button class="stone" type="button" aria-expanded="false">
-          <span class="stone-art" aria-hidden="true">
-            <svg viewbox="0 0 240 130" focusable="false">
-              <path class="stone-shadow" d="M14 86Q28 38 88 28Q152 8 210 48Q244 84 196 106Q96 134 14 86Z"></path>
-              <path class="stone-body" d="M22 76Q30 32 88 22Q150 6 204 42Q232 74 194 96Q104 122 22 76Z"></path>
-              <path class="stone-light" d="M48 62Q66 30 112 28Q152 20 180 40Q128 36 86 62Q64 76 48 62Z"></path>
-              <path class="stone-vein" d="M58 88q34-24 66-16t48-10M92 38q22 6 38-2M170 58q14 12 10 26"></path>
-              <path class="stone-water" d="M4 96q22 12 50 9M184 116q30-2 50-14M70 124h54"></path>
-            </svg>
-          </span>
-          <span class="stone-name">Microbiome correlation</span>
-        </button>
-        <ul class="school">
-          
-          <li class="sat" data-id="secom" data-platforms="R" data-planned="" data-desc="Sparse estimation of linear and nonlinear correlations between taxa in microbiome data." data-status="released">
-            <a class="fish" href="./tools/secom.html#extended-tutorial">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">SECOM</span>
-              
-            </a>
-          </li>
-          
-        </ul>
-      </li>
-      
-      <li class="cat" data-area="Microbiome mediation" style="--c:#a47b36">
-        <button class="stone" type="button" aria-expanded="false">
-          <span class="stone-art" aria-hidden="true">
-            <svg viewbox="0 0 240 130" focusable="false">
-              <path class="stone-shadow" d="M14 86Q28 38 88 28Q152 8 210 48Q244 84 196 106Q96 134 14 86Z"></path>
-              <path class="stone-body" d="M22 76Q30 32 88 22Q150 6 204 42Q232 74 194 96Q104 122 22 76Z"></path>
-              <path class="stone-light" d="M48 62Q66 30 112 28Q152 20 180 40Q128 36 86 62Q64 76 48 62Z"></path>
-              <path class="stone-vein" d="M58 88q34-24 66-16t48-10M92 38q22 6 38-2M170 58q14 12 10 26"></path>
-              <path class="stone-water" d="M4 96q22 12 50 9M184 116q30-2 50-14M70 124h54"></path>
-            </svg>
-          </span>
-          <span class="stone-name">Microbiome mediation</span>
-        </button>
-        <ul class="school">
-          
-          <li class="sat dev" data-id="amma" data-platforms="R|Python|Web tool" data-planned="R|Python|Web tool" data-desc="Mediation analysis with microbiome mediators." data-status="in development">
-            <a class="fish" href="./tools/amma.html">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">AMMA</span>
-              <span class="dev-label">in development</span>
-            </a>
-          </li>
-          
-        </ul>
-      </li>
-      
-      <li class="cat" data-area="Metabolomics correlation" style="--c:#625d78">
-        <button class="stone" type="button" aria-expanded="false">
-          <span class="stone-art" aria-hidden="true">
-            <svg viewbox="0 0 240 130" focusable="false">
-              <path class="stone-shadow" d="M14 86Q28 38 88 28Q152 8 210 48Q244 84 196 106Q96 134 14 86Z"></path>
-              <path class="stone-body" d="M22 76Q30 32 88 22Q150 6 204 42Q232 74 194 96Q104 122 22 76Z"></path>
-              <path class="stone-light" d="M48 62Q66 30 112 28Q152 20 180 40Q128 36 86 62Q64 76 48 62Z"></path>
-              <path class="stone-vein" d="M58 88q34-24 66-16t48-10M92 38q22 6 38-2M170 58q14 12 10 26"></path>
-              <path class="stone-water" d="M4 96q22 12 50 9M184 116q30-2 50-14M70 124h54"></path>
-            </svg>
-          </span>
-          <span class="stone-name">Metabolomics correlation</span>
-        </button>
-        <ul class="school">
-          
-          <li class="sat" data-id="metvae" data-platforms="R|Python|GNPS" data-planned="" data-desc="Sparse correlation networks from untargeted metabolomics data, with variational autoencoder imputation of values below the detection limit." data-status="released">
-            <a class="fish" href="./tools/metvae.html#extended-tutorial">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">MetVAE</span>
-              
-            </a>
-          </li>
-          
-        </ul>
-      </li>
-      
-      <li class="cat" data-area="Multi-omics integration" style="--c:#466675">
-        <button class="stone" type="button" aria-expanded="false">
-          <span class="stone-art" aria-hidden="true">
-            <svg viewbox="0 0 240 130" focusable="false">
-              <path class="stone-shadow" d="M14 86Q28 38 88 28Q152 8 210 48Q244 84 196 106Q96 134 14 86Z"></path>
-              <path class="stone-body" d="M22 76Q30 32 88 22Q150 6 204 42Q232 74 194 96Q104 122 22 76Z"></path>
-              <path class="stone-light" d="M48 62Q66 30 112 28Q152 20 180 40Q128 36 86 62Q64 76 48 62Z"></path>
-              <path class="stone-vein" d="M58 88q34-24 66-16t48-10M92 38q22 6 38-2M170 58q14 12 10 26"></path>
-              <path class="stone-water" d="M4 96q22 12 50 9M184 116q30-2 50-14M70 124h54"></path>
-            </svg>
-          </span>
-          <span class="stone-name">Multi-omics integration</span>
-        </button>
-        <ul class="school">
-          
-          <li class="sat" data-id="triger" data-platforms="R|Python|MATLAB" data-planned="" data-desc="Modules of features that are densely associated across two omics layers and coherent within each layer, detected with a triple-graph model." data-status="released">
-            <a class="fish" href="./tools/triger.html#extended-tutorial">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">TriGer</span>
-              
-            </a>
-          </li>
-          
-          <li class="sat dev" data-id="diagmi" data-platforms="R|Python|Web tool" data-planned="R|Python|Web tool" data-desc="Integration of multi-omics data." data-status="in development">
-            <a class="fish" href="./tools/diagmi.html">
-              <svg class="koi" viewbox="-50 -24 100 48" aria-hidden="true" focusable="false">
-                <g class="koi-turn">
-                  <path class="koi-tail" d="M-25 0C-33-4-40-13-46-15C-42-6-42 6-46 15C-40 13-33 4-25 0Z"></path>
-                  <path class="koi-fin" d="M12-8C8-17-1-19-6-16C1-14 6-11 9-8ZM12 8C8 17-1 19-6 16C1 14 6 11 9 8Z"></path>
-                  <path class="koi-body" d="M31 0C25-10 6-12-10-8C-18-6-24-3-28 0C-24 3-18 6-10 8C6 12 25 10 31 0Z"></path>
-                  <path class="koi-patch" d="M24-5C18-9 8-9 5-4C7 3 16 7 24 5C27 2 27-2 24-5ZM-6-6C-12-7-17-4-17 0C-14 4-8 5-4 2C-3-1-4-4-6-6Z"></path>
-                  <circle class="koi-eye" cx="25" cy="-4.300" r="1.300"></circle><circle class="koi-eye" cx="25" cy="4.300" r="1.300"></circle>
-                </g>
-              </svg>
-              <span class="sat-name">DiAGMI</span>
-              <span class="dev-label">in development</span>
-            </a>
-          </li>
-          
-        </ul>
-      </li>
-      
-    </ul>
-
-    <p class="caption" aria-live="polite" data-default=""></p>
-
-    <div class="filter" role="group" aria-label="Find by platform">
-      <span class="filter-label">Find by platform</span>
-      
-      <button type="button" aria-pressed="false" data-platform="R">R</button>
-      
-      <button type="button" aria-pressed="false" data-platform="Python">Python</button>
-      
-      <button type="button" aria-pressed="false" data-platform="Web tool">Web tool</button>
-      
-      <button type="button" aria-pressed="false" data-platform="QIIME 2">QIIME 2</button>
-      
-      <button type="button" aria-pressed="false" data-platform="GNPS">GNPS</button>
-      
-      <button type="button" aria-pressed="false" data-platform="MATLAB">MATLAB</button>
-      
-      <a class="all-methods" href="tools/index.html">All methods as a list <span>→</span></a>
-    </div>
-  </div>
+<div class="wide intro">
+  <h1>Statistical software for microbiome and <span class="nowrap">multi-omics</span> data</h1>
+  <p class="lead">Start from your question. Every method is open source, with documentation and a tutorial on real data.</p>
 </div>
+<div class="wide">
+  <ul class="questions">
+
+    <li>
+      <div>
+        <h2>Which microbial taxa differ between groups?</h2>
+        <p><a href="./tools/ancombc.html">ANCOM-BC</a><a href="./tools/ancombc2.html">ANCOM-BC2</a><span class="small">R, Python, QIIME 2</span></p>
+      </div>
+      <img src="assets/figures/ancombc-small.svg" alt="Log fold changes of 21 microbial taxa with 95% confidence intervals" width="560" height="100">
+    </li>
+
+    <li>
+      <div>
+        <h2>Which microbial taxa are correlated?</h2>
+        <p><a href="./tools/secom.html">SECOM</a><span class="small">R</span></p>
+      </div>
+      <img src="assets/figures/secom-small.svg" alt="27 correlated pairs among 19 microbial taxa, drawn as arcs" width="560" height="100">
+    </li>
+
+    <li>
+      <div>
+        <h2>Which metabolites vary together?</h2>
+        <p><a href="./tools/metvae.html">MetVAE</a><span class="small">R, Python, GNPS</span></p>
+      </div>
+      <img src="assets/figures/metvae-small.svg" alt="Clusters of correlated metabolites" width="560" height="100">
+    </li>
+
+    <li>
+      <div>
+        <h2>What links multiple omics layers?</h2>
+        <p><a href="./tools/triger.html">TriGer</a><span class="small">R, Python, MATLAB</span></p>
+      </div>
+      <img src="assets/figures/triger-small.svg" alt="Two modules of associated bacterial genera and metabolites" width="560" height="100">
+    </li>
+
+  </ul>
+  <p class="key small">Each figure is a result from that method’s tutorial.<i style="background:var(--pos)"></i>positive<i style="background:var(--neg)"></i>negative</p>
+</div>
+<div class="more"><div class="wide">
+  <div><h2>New here?</h2><p><a href="tools/index.html">Compare the methods</a> by data, design, and output.</p></div>
+  <div><h2>Need help?</h2><p><a href="community.html">Ask a question or report a problem.</a></p></div>
+  <div><h2>In development</h2><p><a href="tools/index.html#in-development"><span class="nowrap">ANCOM-BC3</span>, AMMA, and DiAGMI</a></p></div>
+</div></div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-<script src="assets/front.js"></script>
 
 
 
@@ -964,8 +732,8 @@ window.Quarto = {
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item">
-    <a class="nav-link" href="https://matrix-research-lab.github.io/">
-<p>Lab website</p>
+    <a class="nav-link" href="https://github.com/MATRIX-Research-Lab">
+<p>GitHub</p>
 </a>
   </li>  
 </ul>
@@ -976,4 +744,5 @@ window.Quarto = {
 
 
 
+<script src="site_libs/quarto-contrib/software-site-1.0.0/site.js"></script>
 </body></html>

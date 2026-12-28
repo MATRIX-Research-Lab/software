@@ -1,18 +1,33 @@
 ---
 title: "MetVAE"
-description: "Sparse correlation networks from untargeted metabolomics data, with variational autoencoder imputation of values below the detection limit."
-area: "Metabolomics correlation"
-order: 1
-status: released
-platforms:
+description: "Finds which metabolites vary together in untargeted metabolomics data, adjusted for covariates, when many values fall below the detection limit."
+question: "Which metabolites vary together?"
+order: 4
+platforms: ["R", "Python", "GNPS"]
+home-figure:
+  file: assets/figures/metvae-small.svg
+  alt: "Clusters of correlated metabolites"
+install:
   - name: R
-    url: https://github.com/MATRIX-Research-Lab/MetVAE
+    command: ['`BiocManager::install("MATRIX-Research-Lab/MetVAE")`', '`torch::install_torch()`']
   - name: Python
-    url: https://pypi.org/project/metvae/
+    command: ['`pip install metvae`']
   - name: GNPS
-    url: https://github.com/Some-Earth-2514/GNPS_Local
-related: [secom, triger]
-tutorial: true
+    note: "Provided through a graphical interface in [GNPS_Local](https://some-earth-2514.github.io/GNPS_Local_Documentation/)."
+figure:
+  file: ../assets/figures/metvae.svg
+  width: 820
+  height: 420
+  alt: "Correlation network of 163 metabolites. Glycerolipids with cholesteryl esters, and amino acids with related metabolites, form dense clusters."
+  caption: "Metabolites in 220 stool samples from patients with inflammatory bowel disease and controls. Each line joins two metabolites with an absolute correlation of at least 0.7: coral for positive, teal for negative. The network has 163 metabolites and 778 pairs."
+use-when:
+  - "rows are samples and columns are metabolite abundances;"
+  - "a zero means below the detection limit;"
+  - "covariates such as age or batch should be adjusted for."
+use-other:
+  - "the data are microbial counts: [SECOM](secom.qmd);"
+  - "the question is a difference between groups: [ANCOM-BC2](ancombc2.qmd);"
+  - "there are multiple omics layers: [TriGer](triger.qmd)."
 toc: true
 toc-depth: 2
 toc-title: "On this page"
@@ -23,9 +38,7 @@ knitr:
     comment: "#>"
 ---
 
-::: {.method-meta}
-[Metabolomics correlation]{.area} [released]{.status .released} [R]{.badge-p} [Python]{.badge-p} [GNPS]{.badge-p}
-:::
+## How it works
 
 MetVAE constructs a correlation network from untargeted metabolomics data. Zeros in the abundance table are treated as values below the detection limit and imputed by a variational autoencoder. The effects of the specified sample covariates are removed, and a sparse correlation matrix between metabolite features is estimated. Pairs are retained either by Fisher *z*-tests with multiple-testing correction (`sparse_by_p`) or by the sparse estimation of correlation (SEC) estimator with a penalty selected by cross-validation (`sparse_by_sec`).
 

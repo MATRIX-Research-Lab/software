@@ -1,18 +1,29 @@
 ---
 title: "ANCOM-BC2"
-description: "Differential abundance analysis for multiple groups, with covariate adjustment and repeated measures."
-area: "Microbiome differential abundance"
+description: "Tests which microbial taxa differ across several groups, with covariate adjustment and repeated measures."
+question: "Which microbial taxa differ between groups?"
 order: 2
-status: released
-platforms:
+platforms: ["R", "Python", "QIIME 2"]
+install:
   - name: R
-    url: https://bioconductor.org/packages/ANCOMBC/
+    command: ['`BiocManager::install("ANCOMBC")`']
   - name: Python
-    url: https://scikit.bio/docs/latest/generated/skbio.stats.composition.ancombc2.html
+    command: ['`pip install scikit-bio`']
   - name: QIIME 2
-    url: https://amplicon-docs.qiime2.org/en/stable/references/plugins/composition.html#q2-action-composition-ancombc2
-related: [ancombc, ancombc3, secom]
-tutorial: true
+    note: "Included in the [QIIME 2 amplicon distribution](https://amplicon-docs.qiime2.org/en/stable/references/plugins/composition.html#q2-action-composition-ancombc2) as `qiime composition ancombc2`."
+figure:
+  file: ../assets/figures/ancombc2.svg
+  width: 820
+  height: 402
+  alt: "Estimated log fold changes across lean, overweight, and obese groups. Bacteroidetes and Clostridium cluster IX increase; Clostridium cluster XI and uncultured Clostridiales decrease."
+  caption: "Log fold changes (natural log) relative to the lean group, from the test of a monotone pattern across three body mass index groups. The four named microbial taxa have an adjusted *p*-value below 0.05: coral for an increase, teal for a decrease."
+use-when:
+  - "three or more groups are compared: in pairs, with a reference group, or along an ordered trend;"
+  - "the model needs covariates;"
+  - "the same subjects are measured repeatedly."
+use-other:
+  - "two groups are compared and each subject contributes one sample: [ANCOM-BC](ancombc.qmd) is sufficient;"
+  - "the question is which microbial taxa are correlated: [SECOM](secom.qmd)."
 toc: true
 toc-depth: 2
 toc-title: "On this page"
@@ -23,9 +34,7 @@ knitr:
     comment: "#>"
 ---
 
-::: {.method-meta}
-[Microbiome differential abundance]{.area} [released]{.status .released} [R]{.badge-p} [Python]{.badge-p} [QIIME 2]{.badge-p}
-:::
+## How it works
 
 ANCOM-BC2 extends ANCOM-BC to multigroup comparisons. It supports fixed and random effects, and therefore covariate adjustment and repeated measures. It provides a global test, pairwise comparisons, comparisons against a reference group (Dunnett-type), and trend tests across ordered groups, with control of the mixed directional false discovery rate.
 
@@ -326,5 +335,4 @@ For the Python implementation, also cite: Wu Z, Lin H, Morton JT, Zhu Q. Efficie
 ## Related methods
 
 - [ANCOM-BC](ancombc.qmd): the two-group method that ANCOM-BC2 extends.
-- [ANCOM-BC3](ancombc3.qmd): in development.
 - [SECOM](secom.qmd): correlation between taxa, distributed in the same R package.

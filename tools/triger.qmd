@@ -1,18 +1,32 @@
 ---
 title: "TriGer"
-description: "Modules of features that are densely associated across two omics layers and coherent within each layer, detected with a triple-graph model."
-area: "Multi-omics integration"
-order: 1
-status: released
-platforms:
+description: "Finds groups of features that are strongly associated across two omics layers and coherent within each layer."
+question: "What links multiple omics layers?"
+order: 5
+platforms: ["R", "Python", "MATLAB"]
+home-figure:
+  file: assets/figures/triger-small.svg
+  alt: "Two modules of associated bacterial genera and metabolites"
+install:
   - name: R
-    url: https://github.com/MATRIX-Research-Lab/TriGer
+    command: ['`remotes::install_github("MATRIX-Research-Lab/TriGer")`']
   - name: Python
-    url: https://pypi.org/project/triger/
+    command: ['`pip install triger`']
   - name: MATLAB
-    url: https://github.com/jy2941/TriGer
-related: [diagmi, metvae]
-tutorial: true
+    note: "Clone [jy2941/TriGer](https://github.com/jy2941/TriGer) and add `matlab/methods` and `matlab/visualization` to the path."
+figure:
+  file: ../assets/figures/triger.svg
+  width: 820
+  height: 330
+  alt: "Heat maps of two modules: 10 genera with 14 metabolites, and 11 genera with 36 metabolites. In each module two sets of genera have correlations of opposite sign."
+  caption: "Spearman correlations between gut bacterial genera (rows) and stool metabolites (columns) in the two modules found in 220 samples from patients with inflammatory bowel disease and controls: coral for positive, teal for negative, darker for stronger."
+use-when:
+  - "two omics layers, such as microbiome and metabolome, are measured in the same samples;"
+  - "the question is about sets of features rather than single pairs."
+use-other:
+  - "there is one layer of microbial taxa: [SECOM](secom.qmd);"
+  - "there is one layer of metabolites: [MetVAE](metvae.qmd);"
+  - "the question is a difference between groups: [ANCOM-BC2](ancombc2.qmd)."
 toc: true
 toc-depth: 2
 toc-title: "On this page"
@@ -23,9 +37,7 @@ knitr:
     comment: "#>"
 ---
 
-::: {.method-meta}
-[Multi-omics integration]{.area} [released]{.status .released} [R]{.badge-p} [Python]{.badge-p} [MATLAB]{.badge-p}
-:::
+## How it works
 
 TriGer (triple-graph model) detects modules of features from two omics layers $X$ and $Y$. It uses three association matrices: the cross-omics matrix between $X$ and $Y$, and the within-omics correlation matrices of $X$ and of $Y$. Dense blocks are first extracted from the cross-omics matrix by greedy peeling, and large blocks are then refined with the within-omics matrices. Each module is therefore densely associated across the two layers and coherent within each layer. The parameter `lambda1` is the size penalty of the cross-omics step, and `lambda2` and `lambda3` are the within-omics penalties for $X$ and $Y$; larger values give smaller, denser modules.
 
@@ -252,5 +264,4 @@ Yu J, Lin H, Chen S. Structured cross-omics interaction discovery with a triple-
 
 ## Related methods
 
-- [DiAGMI](diagmi.qmd): integration of multi-omics data (in development).
 - [MetVAE](metvae.qmd): correlation networks within a metabolomics layer.

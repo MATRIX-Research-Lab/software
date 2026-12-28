@@ -1,14 +1,29 @@
 ---
 title: "SECOM"
-description: "Sparse estimation of linear and nonlinear correlations between taxa in microbiome data."
-area: "Microbiome correlation"
-order: 1
-status: released
-platforms:
+description: "Finds which microbial taxa are correlated, linearly or nonlinearly, after bias correction."
+question: "Which microbial taxa are correlated?"
+order: 3
+platforms: ["R"]
+home-figure:
+  file: assets/figures/secom-small.svg
+  alt: "27 correlated pairs among 19 microbial taxa, drawn as arcs"
+install:
   - name: R
-    url: https://bioconductor.org/packages/ANCOMBC/
-related: [metvae, ancombc2]
-tutorial: true
+    command: ['`BiocManager::install("ANCOMBC")`']
+figure:
+  file: ../assets/figures/secom.svg
+  width: 820
+  height: 436
+  alt: "Arcs join 27 pairs of correlated microbial taxa among 19. The strongest correlation is 0.62, between Clostridium clusters I and XI."
+  caption: "Pearson correlations between 19 microbial taxa in Western adults after thresholding: coral for positive, teal for negative, wider for stronger. Pairs without an arc have a correlation set to zero."
+use-when:
+  - "the data are microbial counts from one or more ecosystems;"
+  - "the question is which pairs of microbial taxa vary together;"
+  - "relationships may be nonlinear."
+use-other:
+  - "the data are metabolite abundances: [MetVAE](metvae.qmd);"
+  - "the question is a difference between groups: [ANCOM-BC2](ancombc2.qmd);"
+  - "there are multiple omics layers: [TriGer](triger.qmd)."
 toc: true
 toc-depth: 2
 toc-title: "On this page"
@@ -19,9 +34,7 @@ knitr:
     comment: "#>"
 ---
 
-::: {.method-meta}
-[Microbiome correlation]{.area} [released]{.status .released} [R]{.badge-p}
-:::
+## How it works
 
 SECOM (sparse estimation of correlations among microbiomes) estimates correlations between pairs of taxa, within one ecosystem or across ecosystems. `secom_linear` estimates sparse Pearson or Spearman correlations after bias correction. `secom_dist` estimates distance correlation, which also detects nonlinear relationships.
 

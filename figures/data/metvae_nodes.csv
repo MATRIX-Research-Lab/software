@@ -1,0 +1,164 @@
+metabolite,x,y,cluster
+guanosine,4.649,-7.869,1
+leucine,-2.702,-8.010,2
+C52:3 TAG,5.477,-0.656,3
+alanine,-3.021,-7.740,2
+C22:1 MAG,-6.055,-2.523,4
+C53:3 TAG,5.152,-1.352,3
+uridine,4.518,-8.937,1
+C52:2 TAG,5.476,-1.764,3
+threonine,-1.969,-8.102,2
+C54:2 TAG,4.615,-0.496,3
+C52:4 TAG,5.625,-0.913,3
+C50:2 TAG,5.215,-1.739,3
+pyroglutamic acid,-10.452,4.099,5
+1-methylnicotinamide,-7.986,-0.290,6
+"L-1,2,3,4-tetrahydro-beta-carboline-3-carboxylic acid",-3.182,6.373,7
+C24:0 TAG,-6.487,-1.906,4
+C56:3 TAG,5.259,-0.407,3
+C54:3 TAG,4.913,-1.705,3
+serine,-1.622,-7.519,2
+inosine,4.080,-8.366,1
+C34:2 DAG,4.777,-0.765,3
+C20:0 LPE,-6.676,-3.034,4
+C54:5 TAG,4.507,-1.382,3
+C54:4 TAG,5.197,-0.778,3
+C16:1 CE,0.782,-0.840,3
+C36:2 DAG,4.904,-2.005,3
+sebacate,-3.568,6.025,7
+lithocholic acid,-3.126,7.465,7
+C56:4 TAG,5.434,-1.249,3
+tyrosine,-2.117,-7.670,2
+C50:3 TAG,4.939,-1.029,3
+C20:4 carnitine,-2.923,7.234,7
+eicosapentaenoic acid,3.139,4.829,7
+isoleucine,-1.456,-8.437,2
+C56:2 TAG,5.731,-1.213,3
+phenylalanine,-2.890,-8.528,2
+C16:0 SM,3.357,6.577,7
+C34:2 PC,9.632,4.197,8
+C50:0 TAG,6.074,8.009,9
+C51:2 TAG,4.516,-1.726,3
+C18:2 LPC,0.391,8.528,7
+C16:0 LPC,-2.143,6.926,7
+C52:1 TAG,-9.012,-3.508,10
+cholestenone,-3.617,6.601,7
+glutamate,-0.620,-7.991,2
+3-methyladipate-pimelate,-2.830,6.480,7
+deoxycholic acid,-3.083,7.992,7
+palmitic acid,-10.044,2.195,11
+suberate,-2.846,6.146,7
+pentadecanoate,-3.290,6.896,7
+C52:5 TAG,6.108,-0.775,3
+chenodeoxycholate,-5.882,5.340,7
+C36:3 DAG,3.984,-1.051,3
+undecanedionate,-3.749,6.294,7
+C16:0 LPE,-1.189,-7.054,2
+C18:0 LPC,-1.864,6.246,7
+aspartate,-1.252,-7.822,2
+alpha-ketoisovalerate,-0.776,-7.258,2
+C50:1 TAG,-9.890,-3.420,10
+C48:0 TAG,6.636,7.815,9
+urobilin,-4.245,6.604,7
+xanthine,-0.801,-6.872,2
+methionine,-1.603,-7.994,2
+C36:4 DAG,5.685,-1.532,3
+2-methylglutaric acid,-2.976,5.928,7
+lysine,-1.818,-8.680,2
+C16:0 ceramide (d18:1),-1.129,-1.325,3
+C16 carnitine,-4.784,4.179,7
+C54:6 TAG,4.973,-0.455,3
+trigonelline,-8.040,0.607,6
+2-hydroxymyristic acid,-6.479,6.371,7
+pyridoxamine,-2.544,7.342,7
+alpha-ketoglutarate,-1.867,-7.340,2
+thiamine,-2.337,7.283,7
+C18:1 LPC,-0.453,7.081,7
+creatinine,-3.619,7.587,7
+phenylacetate,-1.502,8.149,7
+C34:1 DAG,4.209,-1.264,3
+C50:4 TAG,4.470,-0.912,3
+C16:0 CE,-0.168,-0.131,3
+C18:1 carnitine,-5.211,3.206,7
+lactate,-2.008,8.537,7
+"1,2,3,4-tetrahydro-1-methyl-beta-carboline-3-carboxylic acid",-3.152,6.718,7
+azelate,-4.167,5.134,7
+ADMA,-3.900,7.356,7
+creatine,-2.543,8.805,7
+trimethyllysine,-3.989,8.608,7
+asparagine,-1.360,-9.984,2
+2-hydroxyhexadecanoate,-4.799,6.049,7
+malate,-1.987,-6.814,2
+C32:0 DAG,6.436,7.007,9
+pipecolic acid,-2.278,9.167,7
+C18:3 LPC,-1.417,5.970,7
+xylose,9.507,-4.026,12
+C30:0 DAG,9.785,2.730,13
+hexadecanedioic acid,8.010,-6.555,14
+C18:1 CE,10.512,-1.511,15
+citrate,-1.886,-5.873,2
+C52:6 TAG,9.396,0.505,3
+C34:0 DAG,7.249,7.574,9
+valine,-2.399,-8.319,2
+propionate,-8.684,-5.820,16
+C18:0e MAG,-2.370,-0.967,3
+C36:2 PC,9.004,4.750,8
+acetylcholine,-2.371,6.457,7
+C20:4 CE,-0.457,-0.803,3
+thymine,-0.737,-6.278,2
+deoxyinosine,-0.190,-7.531,2
+homovanillate,-6.774,-7.114,2
+cholate,-5.092,6.680,7
+N-methylproline,-1.388,10.343,7
+palmitoylethanolamide,-10.321,-1.210,17
+succite,-3.591,9.529,7
+4-methylcatechol,-1.153,7.024,7
+arachidonic acid,1.662,5.629,7
+2-aminobutyric acid,-6.546,-6.340,2
+oleic acid,-11.149,0.924,18
+guanine,-5.690,7.174,7
+uracil,-0.011,-6.866,2
+C20:5 LPC,1.071,8.407,7
+C24:1 SM,3.344,5.781,7
+nicotinate,-0.830,8.218,7
+adrenic acid,6.024,-6.560,19
+glycocholate,6.963,4.523,20
+caproic acid,3.012,10.382,7
+taurochenodesoxycholic acid,1.547,10.149,7
+C48:2 TAG,-10.592,-2.775,10
+8-hydroxy-deoxyguanosine,5.137,-8.468,1
+7-hexadecenoic acid methyl ester,-7.127,-2.391,4
+glutamine,-9.947,4.796,5
+C56:5 TAG,4.799,-1.369,3
+docosahexaenoic acid,2.505,4.413,7
+C52:0 TAG,6.742,8.614,9
+C54:1 TAG,-9.535,-4.230,10
+methylpyridonecarboxamide,-7.212,0.195,6
+stearic acid,-9.528,2.932,11
+4-hydroxy-3-methylacetophenone,-3.932,6.939,7
+methylbutyric aid / valeric / isovaleric,-0.578,9.168,7
+C22:6 CE,0.060,-1.305,3
+C22:5 CE,-1.123,-0.543,3
+tryptophan,-2.293,-8.933,2
+fumarate/maleate,-3.445,-5.323,2
+C18:2 carnitine,-5.934,2.644,7
+palmitoyl glycerol,9.136,-4.764,12
+C44:0 TAG,10.547,2.470,13
+tetradecanedioate,7.804,-5.786,14
+C18:2 CE,10.242,-2.372,15
+C54:7 TAG,8.171,0.017,3
+acetylalanine,-4.218,-8.383,2
+butyrate / isobutytare,-8.084,-5.175,16
+C36:3 PC,8.987,5.616,8
+L-phenyllactic acid,-5.401,-7.097,2
+pseudouridine,0.076,-5.746,2
+linoleoyl ethanolamide,-9.476,-1.143,17
+eicosenoate,-9.590,1.428,11
+C36:0 DAG,8.145,6.945,9
+linoleic acid,-11.045,0.059,18
+urocanic acid,0.978,-6.939,2
+triethanolamine,-3.117,-4.259,2
+eicosatrienoic acid,6.559,-7.241,19
+glycoursodeoxycholic acid,7.543,3.847,20
+C54:8 TAG,10.355,0.687,3
+C18:0 SM,4.379,7.359,7

@@ -1,18 +1,32 @@
 ---
 title: "ANCOM-BC"
-description: "Differential abundance analysis of microbiome count data with correction for sample-specific sampling fraction bias."
-area: "Microbiome differential abundance"
+description: "Tests which microbial taxa differ in abundance between groups, corrected for the bias caused by unequal sampling fractions."
+question: "Which microbial taxa differ between groups?"
 order: 1
-status: released
-platforms:
+platforms: ["R", "Python", "QIIME 2"]
+home-figure:
+  file: assets/figures/ancombc-small.svg
+  alt: "Log fold changes of 21 microbial taxa with 95% confidence intervals"
+install:
   - name: R
-    url: https://bioconductor.org/packages/ANCOMBC/
+    command: ['`BiocManager::install("ANCOMBC")`']
   - name: Python
-    url: https://scikit.bio/docs/latest/generated/skbio.stats.composition.ancombc.html
+    command: ['`pip install scikit-bio`']
   - name: QIIME 2
-    url: https://amplicon-docs.qiime2.org/en/stable/references/plugins/composition.html#q2-action-composition-ancombc
-related: [ancombc2, ancombc3, secom]
-tutorial: true
+    note: "Included in the [QIIME 2 amplicon distribution](https://amplicon-docs.qiime2.org/en/stable/references/plugins/composition.html#q2-action-composition-ancombc) as `qiime composition ancombc`."
+figure:
+  file: ../assets/figures/ancombc.svg
+  width: 820
+  height: 537
+  alt: "Log fold changes of 21 microbial taxa, obese versus lean, with 95% confidence intervals. Clostridium cluster IX is higher in the obese group, with an adjusted p-value below 0.05."
+  caption: "Log fold changes (natural log) in absolute abundance of 21 microbial taxa in Western adults, obese versus lean, with 95% confidence intervals, adjusted for age and region. The filled point has an adjusted *p*-value below 0.05."
+use-when:
+  - "the data are microbial counts from two or more groups;"
+  - "an effect estimate with its standard error is needed for each microbial taxon;"
+  - "each subject contributes one sample."
+use-other:
+  - "subjects are measured repeatedly, or the question is a pairwise comparison or a trend: [ANCOM-BC2](ancombc2.qmd);"
+  - "the question is which microbial taxa are correlated: [SECOM](secom.qmd)."
 toc: true
 toc-depth: 2
 toc-title: "On this page"
@@ -23,9 +37,7 @@ knitr:
     comment: "#>"
 ---
 
-::: {.method-meta}
-[Microbiome differential abundance]{.area} [released]{.status .released} [R]{.badge-p} [Python]{.badge-p} [QIIME 2]{.badge-p}
-:::
+## How it works
 
 ANCOM-BC (analysis of compositions of microbiomes with bias correction) tests for differential abundance of taxa between groups. It estimates the sample-specific sampling fraction, corrects the resulting bias in a log-linear model, and reports effect estimates, standard errors, and adjusted *p*-values for each taxon.
 
@@ -276,5 +288,4 @@ For the Python implementation, also cite: Wu Z, Lin H, Morton JT, Zhu Q. Efficie
 ## Related methods
 
 - [ANCOM-BC2](ancombc2.qmd): multiple groups, covariate adjustment, and repeated measures.
-- [ANCOM-BC3](ancombc3.qmd): in development.
 - [SECOM](secom.qmd): correlation between taxa, distributed in the same R package.

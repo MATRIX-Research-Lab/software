@@ -1,0 +1,28 @@
+taxon_1,taxon_2,r
+Actinobacteria,Bacilli,0.38
+Actinobacteria,Bacteroidetes,-0.45
+Actinobacteria,Clostridium cluster XI,0.48
+Actinobacteria,Clostridium cluster XVI,0.39
+Bacilli,Bacteroidetes,-0.34
+Bacilli,Clostridium cluster XIVa,0.33
+Bacteroidetes,Clostridium cluster IX,0.31
+Bacteroidetes,Clostridium cluster XI,-0.44
+Bacteroidetes,Clostridium cluster XV,-0.35
+Bacteroidetes,Proteobacteria,0.34
+Clostridium cluster I,Clostridium cluster XI,0.62
+Clostridium cluster III,Clostridium cluster XIVa,0.48
+Clostridium cluster III,Proteobacteria,-0.33
+Clostridium cluster IV,Clostridium cluster XIII,-0.38
+Clostridium cluster IV,Fusobacteria,-0.37
+Clostridium cluster IV,Uncultured Clostridiales,0.52
+Clostridium cluster IV,Verrucomicrobia,0.31
+Clostridium cluster XI,Clostridium cluster XVI,0.32
+Clostridium cluster XIII,Clostridium cluster XIVa,-0.43
+Clostridium cluster XIII,Fusobacteria,0.55
+Clostridium cluster XIII,Verrucomicrobia,-0.36
+Clostridium cluster XIVa,Clostridium cluster XVI,0.33
+Clostridium cluster XIVa,Clostridium cluster XVIII,0.34
+Clostridium cluster XIVa,Fusobacteria,-0.41
+Clostridium cluster XVI,Clostridium cluster XVII,0.32
+Fusobacteria,Verrucomicrobia,-0.39
+Uncultured Clostridiales,Uncultured Mollicutes,0.57

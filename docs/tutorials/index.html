@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Worked analyses of real data, with the code and its output.">
 
-<title>Tutorials – Open-Source Software</title>
+<title>Tutorials – MATRIX Lab Open-Source Software</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -44,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ba76710c152a9e70589c0ebadcc5f94a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ab84bda778f937aa71a066ec42fbc3ce.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e685adfa9bcbe4206b0089c43b4eb21f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a27e80e9a405e339303eea5af1d406ef.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,6 +78,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<link rel="stylesheet" href="../assets/fonts.css">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 
@@ -88,18 +90,18 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../assets/icon.png" alt="MATRIX Lab" class="navbar-logo light-content">
-    <img src="../assets/icon.png" alt="MATRIX Lab" class="navbar-logo dark-content">
+    <img src="../assets/icon.svg" alt="Home" class="navbar-logo light-content">
+    <img src="../assets/icon.svg" alt="Home" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Open-Source Software</span>
+    <span class="navbar-title">MATRIX Lab Open-Source Software</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../tools/index.html"> 
 <span class="menu-text">Tools</span></a>
@@ -110,13 +112,11 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../community.html"> 
-<span class="menu-text">Community</span></a>
+<span class="menu-text">Help</span></a>
   </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://matrix-research-lab.github.io/"> 
-<span class="menu-text">MATRIX Lab</span></a>
+<span class="menu-text">Lab website</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -139,6 +139,11 @@ ul.task-list li input[type="checkbox"] {
 <h1 class="title">Tutorials</h1>
 </div>
 
+<div>
+  <div class="description">
+    Worked analyses of real data, with the code and its output.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -153,8 +158,18 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="extended-tutorials" class="level2">
+<h2 class="anchored" data-anchor-id="extended-tutorials">Extended tutorials</h2>
+<ul>
+<li><a href="../tools/ancombc.html#extended-tutorial">ANCOM-BC</a>: differential abundance between body mass index groups in Western adults (HITChip Atlas).</li>
+<li><a href="../tools/ancombc2.html#extended-tutorial">ANCOM-BC2</a>: global, pairwise, Dunnett-type, and trend tests across body mass index groups (HITChip Atlas).</li>
+<li><a href="../tools/secom.html#extended-tutorial">SECOM</a>: linear and distance correlation between microbial taxa (HITChip Atlas).</li>
+<li><a href="../tools/metvae.html#extended-tutorial">MetVAE</a>: correlation network of stool metabolites in patients with inflammatory bowel disease and controls.</li>
+<li><a href="../tools/triger.html#extended-tutorial">TriGer</a>: modules of gut bacterial genera and stool metabolites in patients with inflammatory bowel disease and controls.</li>
+</ul>
+</section>
 <section id="package-tutorials" class="level2">
-<h2 class="anchored" data-anchor-id="package-tutorials">Package tutorials</h2>
+<h2 class="anchored" data-anchor-id="package-tutorials">Package documentation</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -223,46 +238,6 @@ ul.task-list li input[type="checkbox"] {
 <td>TriGer</td>
 <td>Python</td>
 <td><a href="https://github.com/MATRIX-Research-Lab/TriGer-PyPI#quick-start">Quick start and functions</a></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="extended-tutorials" class="level2">
-<h2 class="anchored" data-anchor-id="extended-tutorials">Extended tutorials</h2>
-<p>Extended tutorials are worked analyses with executed code and output. Each one is part of the page of its method.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Method</th>
-<th>Platform</th>
-<th>Tutorial</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>ANCOM-BC</td>
-<td>R</td>
-<td><a href="../tools/ancombc.html#extended-tutorial">Differential abundance between BMI groups in the HITChip Atlas data</a></td>
-</tr>
-<tr class="even">
-<td>ANCOM-BC2</td>
-<td>R</td>
-<td><a href="../tools/ancombc2.html#extended-tutorial">Multigroup comparison of BMI groups: global, pairwise, Dunnett-type, and trend tests</a></td>
-</tr>
-<tr class="odd">
-<td>SECOM</td>
-<td>R</td>
-<td><a href="../tools/secom.html#extended-tutorial">Linear and distance correlation between taxa in the HITChip Atlas data</a></td>
-</tr>
-<tr class="even">
-<td>MetVAE</td>
-<td>R</td>
-<td><a href="../tools/metvae.html#extended-tutorial">Metabolite correlation network in stool metabolomes from patients with inflammatory bowel disease and controls</a></td>
-</tr>
-<tr class="odd">
-<td>TriGer</td>
-<td>R</td>
-<td><a href="../tools/triger.html#extended-tutorial">Modules of gut bacterial genera and stool metabolites in inflammatory bowel disease and controls</a></td>
 </tr>
 </tbody>
 </table>
@@ -759,8 +734,8 @@ ul.task-list li input[type="checkbox"] {
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item">
-    <a class="nav-link" href="https://matrix-research-lab.github.io/">
-<p>Lab website</p>
+    <a class="nav-link" href="https://github.com/MATRIX-Research-Lab">
+<p>GitHub</p>
 </a>
   </li>  
 </ul>
@@ -771,4 +746,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="../site_libs/quarto-contrib/software-site-1.0.0/site.js"></script>
 </body></html>

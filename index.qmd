@@ -1,5 +1,5 @@
 ---
-pagetitle: "Open-Source Software"
+pagetitle: "MATRIX Lab Open-Source Software"
 page-layout: custom
 listing:
   id: front
@@ -13,7 +13,3 @@ listing:
 
 ::: {#front}
 :::
-
-```{=html}
-<script src="assets/front.js"></script>
-```

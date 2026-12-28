@@ -1,39 +1,60 @@
 project:
   type: website
   output-dir: docs
+  render: ["*.qmd", "tools/*.qmd", "tutorials/*.qmd"]
   resources:
-    - assets/front.js
+    - assets/seal.svg
+    - assets/figures/
+    - assets/fonts.css
+    - assets/fonts/
   post-render:
     - touch docs/.nojekyll
 
 website:
-  title: "Open-Source Software"
+  title: "MATRIX Lab Open-Source Software"
   favicon: assets/icon.png
   description: "Open-source statistical software for microbiome, metabolomics, and multi-omics data from the MATRIX Research Lab."
   site-url: https://matrix-research-lab.github.io/software/
+  bread-crumbs: false
   navbar:
-    logo: assets/icon.png
-    logo-alt: "MATRIX Lab"
-    left:
+    logo: assets/icon.svg
+    logo-alt: "Home"
+    right:
       - href: tools/index.qmd
         text: Tools
       - href: tutorials/index.qmd
         text: Tutorials
       - href: community.qmd
-        text: Community
-    right:
+        text: Help
       - href: https://matrix-research-lab.github.io/
-        text: MATRIX Lab
+        text: Lab website
+  sidebar:
+    id: tools
+    style: floating
+    contents:
+      - section: "Group differences"
+        contents: [tools/ancombc.qmd, tools/ancombc2.qmd]
+      - section: "Correlated microbial taxa"
+        contents: [tools/secom.qmd]
+      - section: "Correlated metabolites"
+        contents: [tools/metvae.qmd]
+      - section: "Multiple omics layers"
+        contents: [tools/triger.qmd]
   page-footer:
     left: "MATRIX Research Lab, University of Maryland School of Public Health"
     right:
-      - href: https://matrix-research-lab.github.io/
-        text: Lab website
+      - href: https://github.com/MATRIX-Research-Lab
+        text: GitHub
+
+filters:
+  - path: filters/tool-page.lua
+    at: pre-ast
 
 format:
   html:
     theme: [cosmo, assets/theme.scss]
-    css: assets/site.css
+    css: [assets/fonts.css, assets/site.css]
+    highlight-style: a11y
     toc: false
     code-copy: true
 

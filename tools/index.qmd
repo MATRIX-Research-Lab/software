@@ -1,20 +1,26 @@
 ---
 title: "Tools"
-listing:
-  contents:
-    - "*.qmd"
-    - "!index.qmd"
-  type: table
-  sort: ["area", "order"]
-  fields: [title, area, status, description]
-  field-display-names:
-    title: "Method"
-    area: "Analysis"
-    status: "Status"
-    description: "Purpose"
-  sort-ui: false
-  filter-ui: true
-  page-size: 100
+description: "Compare the methods by data, design, and output."
+aliases:
+  - amma.html
+  - ancombc3.html
+  - diagmi.html
 ---
 
-[All methods, by type of analysis. Each method page lists the platforms on which the method is available, with installation commands, documentation, and citation.]{.lead-line}
+::: {.wide-table}
+| Method | Question | Data | Design | Output |
+|---|---|---|---|---|
+| [[ANCOM-BC]{.nowrap}](ancombc.qmd) | Which microbial taxa differ between groups? | Microbial counts | Two or more groups; covariates | Log fold change, standard error, and adjusted *p*-value for each taxon; global test |
+| [[ANCOM-BC2]{.nowrap}](ancombc2.qmd) | Which microbial taxa differ between groups? | Microbial counts | Several groups; covariates; repeated measures | As ANCOM-BC, with pairwise, Dunnett-type, and trend tests |
+| [SECOM](secom.qmd) | Which microbial taxa are correlated? | Microbial counts | One or more ecosystems | Sparse Pearson, Spearman, or distance correlation |
+| [MetVAE](metvae.qmd) | Which metabolites vary together? | Metabolite abundances | Covariates; values below the detection limit | Sparse correlation network |
+| [TriGer](triger.qmd) | What links multiple omics layers? | Two omics layers | Both layers measured in the same samples | Modules of associated features |
+:::
+
+## In development
+
+These methods have no release yet. Documentation and tutorials will be published here at release.
+
+- **ANCOM-BC3**: the next method in the ANCOM-BC family for differential abundance analysis. Planned for R, Python, and a web tool.
+- **AMMA**: mediation analysis with microbiome mediators. Planned for R, Python, and a web tool.
+- **DiAGMI**: integration of multi-omics data. Planned for R, Python, and a web tool.
