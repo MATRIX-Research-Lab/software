@@ -8,6 +8,7 @@ project:
 
 website:
   title: "Open-Source Software"
+  favicon: assets/icon.png
   description: "Open-source statistical software for microbiome, metabolomics, and multi-omics data from the MATRIX Research Lab."
   site-url: https://matrix-research-lab.github.io/software/
   navbar:
